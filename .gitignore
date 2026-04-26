@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+*/node_modules/
+
+# Environment
+.env
+**/.env
+
+# Uploads (optional — include if you want to track sample images)
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Build
+frontend/build/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
